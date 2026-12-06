@@ -9,7 +9,7 @@
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0A0E16;--surface:#121927;--ink:#EEF1F7;--muted:#8B95A8;--line:#212A3B;--accent:#7D8BFF;color-scheme:dark}}
 :root[data-theme="dark"]{--bg:#0A0E16;--surface:#121927;--ink:#EEF1F7;--muted:#8B95A8;--line:#212A3B;--accent:#7D8BFF;color-scheme:dark}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "PingFang TC","Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;
-  padding:calc(16px + env(safe-area-inset-top,0px)) 16px calc(32px + env(safe-area-inset-bottom,0px))}
+  padding:calc(16px + env(safe-area-inset-top,0px)) 16px calc(110px + env(safe-area-inset-bottom,0px))}
 main{max-width:640px;margin:0 auto;background:var(--surface);border-radius:20px;padding:20px 22px;border:1px solid var(--line)}
 h1{font-size:1.3rem;margin:0 0 4px}
 h2{font-size:1rem;margin:22px 0 4px}
@@ -30,7 +30,7 @@ nav{max-width:640px;margin:0 auto}
   <p>本 App 沒有帳號、沒有分析或追蹤工具，也不使用相機，我們自己不收集任何資料。App 含 Google AdMob 廣告，Google 可能收集的資料見下方「廣告」；iPhone 版買了「移除廣告」就不再載入廣告。</p>
 
   <h2>麥克風</h2>
-  <p>只有在你按下「收訊」頁的「開始收訊」時，App 才會開啟麥克風（最多 60 秒，切到背景或離開這一頁就會關閉），用來錄下你的貓的叫聲。音高、長短等分析全部在手機上完成，錄音不會上傳到任何伺服器，也不會分享給任何人。不開麥克風，其他功能都能正常使用。</p>
+  <p>只有在你按下「收訊」頁的「開始收訊」時，App 才會開啟麥克風（每次最多 60 秒，看廣告或買了「移除廣告」後可以再聽 5 分鐘；切到背景或離開這一頁就會關閉），用來錄下你的貓的叫聲。音高、長短等分析全部在手機上完成，錄音不會上傳到任何伺服器，也不會分享給任何人。不開麥克風，其他功能都能正常使用。</p>
 
   <h2>存在你裝置上的資料</h2>
   <p>播放設定（循環／單次、自動停止時間）、你錄下的貓叫錄音與分析結果、你標上的情境，以及貓的名字和聲音反應紀錄。這些只儲存在這台裝置的本機儲存空間，不會上傳到任何地方。你可以在 App 裡隨時清除，刪除 App 也會一併刪除。</p>
@@ -41,7 +41,7 @@ nav{max-width:640px;margin:0 auto}
   <h2>廣告</h2>
   <p>App 在「百科」和「依據」兩頁的底部顯示 Google AdMob 橫幅廣告；在「收訊」頁，你也可以自己選擇看一則廣告，換收訊再聽 5 分鐘，或多 3 個「牠自己的聲音」按鍵。不看廣告，其他功能都能照常使用。</p>
   <p>iPhone 版不會要求「追蹤」權限，一律只顯示非個人化廣告，不會跨 App 或網站追蹤你。</p>
-  <p>顯示廣告時，Google 可能會收集並處理裝置的廣告 ID、大概位置（由 IP 位址推估）、App 互動與診斷資料，用於投放、衡量廣告與防止詐騙。在歐洲經濟區、英國和瑞士，App 會先詢問你是否同意個人化廣告。你可以在手機「設定 → Google → 廣告」重設或刪除廣告 ID。詳見 <a href="https://policies.google.com/technologies/partner-sites">Google 如何使用合作夥伴網站或應用程式的資料</a>。你錄下的貓叫錄音與分析結果不會提供給廣告商。</p>
+  <p>顯示廣告時，Google 可能會收集並處理裝置的廣告 ID、大概位置（由 IP 位址推估）、App 互動與診斷資料，用於投放、衡量廣告與防止詐騙。在歐洲經濟區、英國和瑞士，App 會先詢問你是否同意（iPhone 版不論是否同意，都只顯示非個人化廣告）。iPhone 版不使用廣告識別碼（IDFA），也不會要求追蹤權限；Android 版可以在手機「設定 → Google → 廣告」重設或刪除廣告 ID。詳見 <a href="https://policies.google.com/technologies/partner-sites">Google 如何使用合作夥伴網站或應用程式的資料</a>。你錄下的貓叫錄音與分析結果不會提供給廣告商。</p>
 
   <h2>移除廣告（App 內購買，只有 iPhone 版）</h2>
   <p>iPhone 版的「依據」頁可以用 NT$60 一次買斷「移除廣告」：橫幅不再出現，收訊延長和多 3 格也不用看廣告。付款由 App Store 處理，我們拿不到你的付款資料；App 只向商店查詢你是否買過，用來決定要不要顯示廣告。換手機或重裝後按「恢復購買」即可。</p>
