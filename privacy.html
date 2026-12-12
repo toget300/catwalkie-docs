@@ -18,11 +18,18 @@ small,.muted{color:var(--muted)}
 a{color:var(--accent)}
 .back{display:inline-block;margin:0 auto 12px;max-width:640px}
 nav{max-width:640px;margin:0 auto}
+.langs{max-width:640px;margin:0 auto 10px;display:flex;flex-wrap:wrap;gap:4px 12px;font-size:.9rem}
+.langs a[aria-current]{font-weight:700;text-decoration:none;color:var(--ink)}
+[lang="en"] body,body:lang(en){font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,system-ui,sans-serif}
+[lang="zh-Hans"] body,body:lang(zh-Hans){font-family:"PingFang SC","Noto Sans SC","Microsoft YaHei",system-ui,sans-serif}
+[lang="ja"] body,body:lang(ja){font-family:"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic",system-ui,sans-serif}
+[lang="ko"] body,body:lang(ko){font-family:"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,sans-serif}
 </style>
 </head>
 <body>
 <nav><a class="back" href="index.html">← 支援與常見問題</a></nav>
-<main>
+<div class="langs"><a href="?lang=zh-Hant" data-l="zh-Hant">繁體中文</a><a href="?lang=en" data-l="en">English</a><a href="?lang=zh-Hans" data-l="zh-Hans">简体中文</a><a href="?lang=ja" data-l="ja">日本語</a><a href="?lang=ko" data-l="ko">한국어</a></div>
+<main lang="zh-Hant">
   <h1>隱私權政策</h1>
   <p class="muted">貓咪對講機・最後更新：2026 年 12 月 6 日</p>
 
@@ -52,5 +59,141 @@ nav{max-width:640px;margin:0 auto}
   <h2>聯絡我們</h2>
   <p>對本政策有任何問題，請寫信至：<a href="mailto:toget300@gmail.com">toget300@gmail.com</a></p>
 </main>
+<main lang="en" hidden>
+  <h1>Privacy Policy</h1>
+  <p class="muted">Cat Walkie-Talkie · Last updated: December 6, 2026</p>
+
+  <h2>What data we collect</h2>
+  <p>The app has no accounts and no analytics or tracking tools, and it does not use the camera. We ourselves collect no data. The app shows Google AdMob ads; what Google may collect is described under "Ads" below. On iPhone, ads stop loading once you buy "Remove Ads".</p>
+
+  <h2>Microphone</h2>
+  <p>The app turns on the microphone only when you tap "Start listening" on the Listen tab (up to 60 seconds each time, or 5 more minutes after watching an ad or buying "Remove Ads"; it turns off when the app goes to the background or you leave the tab). It is used to record your cat's meows. All analysis, such as pitch and length, happens on your phone. Recordings are never uploaded to any server or shared with anyone. Every other feature works without the microphone.</p>
+
+  <h2>Data stored on your device</h2>
+  <p>Playback settings (loop/once, auto-stop time), the meows you record and their analysis, the situations you label, your cats' names and their reaction log. These are stored only in this device's local storage and are never uploaded anywhere. You can clear them in the app at any time, and deleting the app deletes them too.</p>
+
+  <h2>Third-party services</h2>
+  <p>Apart from Google AdMob ads, and the App Store when you buy or restore "Remove Ads" on iPhone, the app does not connect to any server; all sounds and content are built in. A website opens in your system browser only when you tap a source link on the Sources tab.</p>
+
+  <h2>Ads</h2>
+  <p>The app shows a Google AdMob banner at the bottom of the Guide and Sources tabs. On the Listen tab you can also choose to watch an ad for 5 more minutes of listening or 3 more "your cat's own voice" keys. Everything else works without watching ads.</p>
+  <p>On iPhone, the app does not ask for tracking permission, shows only non-personalized ads, and does not track you across other apps or websites.</p>
+  <p>When ads are shown, Google may collect and process the device's advertising ID, approximate location (estimated from the IP address), app interaction and diagnostic data, to serve and measure ads and prevent fraud. In the European Economic Area, the UK and Switzerland, the app asks for your consent first (on iPhone, ads are non-personalized whatever you choose). The iPhone version does not use the advertising identifier (IDFA) and does not ask for tracking permission; on Android you can reset or delete your advertising ID in Settings → Google → Ads. See <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>. Your cat recordings and their analysis are never given to advertisers.</p>
+
+  <h2>Remove Ads (in-app purchase, iPhone only)</h2>
+  <p>On iPhone, you can buy "Remove Ads" once on the Sources tab (price as shown in the App Store): the banner no longer appears, and extra listening time and extra keys no longer need an ad. Payment is handled by the App Store and we never receive your payment details; the app only asks the store whether you have bought it, to decide whether to show ads. After switching phones or reinstalling, tap "Restore Purchases".</p>
+
+  <h2>Children's privacy</h2>
+  <p>This app is not designed for children and does not knowingly collect personal information from children.</p>
+
+  <h2>Contact</h2>
+  <p>If you have any questions about this policy, email: <a href="mailto:toget300@gmail.com">toget300@gmail.com</a></p>
+</main>
+<main lang="zh-Hans" hidden>
+  <h1>隐私政策</h1>
+  <p class="muted">猫咪对讲机・最后更新：2026 年 12 月 6 日</p>
+
+  <h2>我们收集哪些数据</h2>
+  <p>本 App 没有账号，没有分析或跟踪工具，也不使用相机，我们自己不收集任何数据。App 含 Google AdMob 广告，Google 可能收集的数据见下方「广告」；iPhone 版购买「移除广告」后就不再加载广告。</p>
+
+  <h2>麦克风</h2>
+  <p>只有在你点击「收讯」页的「开始收讯」时，App 才会打开麦克风（每次最多 60 秒，看广告或购买「移除广告」后可以再听 5 分钟；切到后台或离开这一页就会关闭），用来录下你家猫咪的叫声。音高、长短等分析全部在手机上完成，录音不会上传到任何服务器，也不会分享给任何人。不打开麦克风，其他功能都能正常使用。</p>
+
+  <h2>保存在你设备上的数据</h2>
+  <p>播放设置（循环／单次、自动停止时间）、你录下的猫叫录音与分析结果、你标注的情境，以及猫咪的名字和声音反应记录。这些只保存在这台设备的本地存储中，不会上传到任何地方。你可以随时在 App 里清除，删除 App 也会一并删除。</p>
+
+  <h2>连接的第三方服务</h2>
+  <p>除了 Google AdMob 广告，以及 iPhone 版购买或恢复「移除广告」时连接 App Store，本 App 不会连接任何服务器，所有声音和内容都内置在 App 里。只有当你点击「依据」页的资料来源链接时，才会用系统浏览器打开该网站。</p>
+
+  <h2>广告</h2>
+  <p>App 在「百科」和「依据」两页的底部显示 Google AdMob 横幅广告；在「收讯」页，你也可以自己选择看一则广告，换取再听 5 分钟，或多 3 个「它自己的声音」按键。不看广告，其他功能都能照常使用。</p>
+  <p>iPhone 版不会请求「跟踪」权限，只显示非个性化广告，不会跨 App 或网站跟踪你。</p>
+  <p>显示广告时，Google 可能会收集并处理设备的广告 ID、大致位置（由 IP 地址推估）、App 互动与诊断数据，用于投放、衡量广告与防止欺诈。在欧洲经济区、英国和瑞士，App 会先征求你的同意（iPhone 版无论是否同意，都只显示非个性化广告）。iPhone 版不使用广告标识符（IDFA），也不会请求跟踪权限；Android 版可以在手机「设置 → Google → 广告」重置或删除广告 ID。详见 <a href="https://policies.google.com/technologies/partner-sites">Google 如何使用合作伙伴网站或应用中的信息</a>。你录下的猫叫录音与分析结果不会提供给广告商。</p>
+
+  <h2>移除广告（App 内购买，仅限 iPhone 版）</h2>
+  <p>iPhone 版可以在「依据」页一次性购买「移除广告」（实际价格以 App Store 显示为准）：横幅不再出现，延长收讯和多 3 格也不用看广告。付款由 App Store 处理，我们拿不到你的付款信息；App 只向商店查询你是否购买过，用来决定是否显示广告。换手机或重装后点击「恢复购买」即可。</p>
+
+  <h2>儿童隐私</h2>
+  <p>本 App 不是为儿童设计的，也不会有意收集儿童的个人信息。</p>
+
+  <h2>联系我们</h2>
+  <p>对本政策有任何疑问，请发邮件至：<a href="mailto:toget300@gmail.com">toget300@gmail.com</a></p>
+</main>
+<main lang="ja" hidden>
+  <h1>プライバシーポリシー</h1>
+  <p class="muted">ねこ無線機・最終更新：2026年12月6日</p>
+
+  <h2>収集するデータ</h2>
+  <p>本アプリにはアカウントがなく、分析ツールやトラッキングツールも使わず、カメラも使用しません。私たち自身はデータを一切収集しません。アプリには Google AdMob の広告があり、Google が収集する可能性のあるデータは下の「広告」をご覧ください。iPhone 版で「広告を削除」を購入すると、広告は読み込まれなくなります。</p>
+
+  <h2>マイク</h2>
+  <p>「受信」タブの「受信開始」をタップしたときだけマイクをオンにし（1回最大60秒。広告を見るか「広告を削除」を購入すると、さらに5分聞けます。バックグラウンドに移るかタブを離れるとオフになります）、猫の鳴き声を録音します。音の高さや長さなどの分析はすべて端末上で行い、録音をサーバーにアップロードしたり、誰かと共有したりすることはありません。マイクを使わなくても、ほかの機能はすべて使えます。</p>
+
+  <h2>端末に保存されるデータ</h2>
+  <p>再生設定（ループ／1回、自動停止の時間）、録音した鳴き声と分析結果、つけた場面ラベル、猫の名前と反応の記録。これらはこの端末のローカルストレージにだけ保存され、どこにもアップロードされません。アプリ内でいつでも消去でき、アプリを削除すると一緒に削除されます。</p>
+
+  <h2>接続する第三者サービス</h2>
+  <p>Google AdMob の広告と、iPhone 版で「広告を削除」を購入・復元するときの App Store 以外、本アプリはどのサーバーにも接続しません。音声とコンテンツはすべてアプリに内蔵されています。「出典」タブの資料リンクをタップしたときだけ、システムのブラウザでそのサイトを開きます。</p>
+
+  <h2>広告</h2>
+  <p>「図鑑」と「出典」の2つのタブの下部に Google AdMob のバナー広告を表示します。「受信」タブでは、自分で選んで広告を1本見ると、受信をさらに5分延長するか、「うちの子の声」ボタンを3つ増やせます。広告を見なくても、ほかの機能はすべて使えます。</p>
+  <p>iPhone 版は「トラッキング」の許可を求めず、パーソナライズされていない広告だけを表示し、ほかのアプリやウェブサイトをまたいで追跡することはありません。</p>
+  <p>広告を表示する際、Google が端末の広告 ID、おおよその位置（IP アドレスから推定）、アプリの操作データや診断データを収集・処理し、広告の配信や効果測定、不正防止に使うことがあります。欧州経済領域、英国、スイスでは、先に同意を確認します（iPhone 版は同意の有無にかかわらず、パーソナライズされていない広告だけを表示します）。iPhone 版は広告識別子（IDFA）を使わず、トラッキングの許可も求めません。Android 版は端末の「設定 → Google → 広告」で広告 ID をリセットまたは削除できます。詳しくは <a href="https://policies.google.com/technologies/partner-sites">Google のサービスを使用するサイトやアプリから収集した情報の Google による使用</a> をご覧ください。録音した鳴き声や分析結果を広告主に提供することはありません。</p>
+
+  <h2>広告を削除（アプリ内課金、iPhone 版のみ）</h2>
+  <p>iPhone 版は「出典」タブで「広告を削除」を買い切りで購入できます（実際の価格は App Store の表示に従います）。バナーが表示されなくなり、受信の延長やボタンの追加にも広告が不要になります。支払いは App Store が処理し、私たちが支払い情報を受け取ることはありません。アプリはストアに購入済みかどうかを問い合わせ、広告を表示するかどうかの判断にだけ使います。機種変更や再インストールの後は「購入を復元」をタップしてください。</p>
+
+  <h2>子どものプライバシー</h2>
+  <p>本アプリは子ども向けに設計されたものではなく、子どもの個人情報を意図的に収集することはありません。</p>
+
+  <h2>お問い合わせ</h2>
+  <p>本ポリシーについてご質問があれば、こちらまでメールでご連絡ください：<a href="mailto:toget300@gmail.com">toget300@gmail.com</a></p>
+</main>
+<main lang="ko" hidden>
+  <h1>개인정보처리방침</h1>
+  <p class="muted">고양이 무전기 · 최종 업데이트: 2026년 12월 6일</p>
+
+  <h2>수집하는 데이터</h2>
+  <p>이 앱에는 계정이 없고, 분석이나 추적 도구를 쓰지 않으며, 카메라도 사용하지 않아요. 저희는 어떤 데이터도 직접 수집하지 않아요. 앱에는 Google AdMob 광고가 있으며, Google이 수집할 수 있는 데이터는 아래 '광고'를 참고하세요. iPhone 버전에서 '광고 제거'를 구매하면 광고를 더 이상 불러오지 않아요.</p>
+
+  <h2>마이크</h2>
+  <p>'수신' 탭에서 '수신 시작'을 누를 때만 마이크를 켜서(한 번에 최대 60초, 광고를 보거나 '광고 제거'를 구매하면 5분 더 들을 수 있어요. 앱이 백그라운드로 가거나 탭을 떠나면 꺼져요) 고양이 울음소리를 녹음해요. 음높이와 길이 같은 분석은 모두 휴대폰에서 이루어지고, 녹음은 어떤 서버에도 업로드되지 않으며 누구와도 공유되지 않아요. 마이크를 켜지 않아도 다른 기능은 모두 쓸 수 있어요.</p>
+
+  <h2>기기에 저장되는 데이터</h2>
+  <p>재생 설정(반복/한 번, 자동 정지 시간), 녹음한 울음소리와 분석 결과, 붙인 상황 라벨, 고양이 이름과 반응 기록. 이 데이터는 이 기기의 로컬 저장소에만 저장되고 어디에도 업로드되지 않아요. 앱에서 언제든 지울 수 있고, 앱을 삭제하면 함께 삭제돼요.</p>
+
+  <h2>연결하는 제3자 서비스</h2>
+  <p>Google AdMob 광고와, iPhone 버전에서 '광고 제거'를 구매하거나 복원할 때의 App Store를 제외하면 이 앱은 어떤 서버에도 연결하지 않아요. 모든 소리와 콘텐츠는 앱에 들어 있어요. '출처' 탭의 자료 링크를 누를 때만 시스템 브라우저로 해당 사이트를 열어요.</p>
+
+  <h2>광고</h2>
+  <p>'백과'와 '출처' 탭 하단에 Google AdMob 배너 광고를 표시해요. '수신' 탭에서는 직접 선택해 광고를 한 편 보면 수신을 5분 더 하거나 '우리 고양이 목소리' 버튼을 3개 더 만들 수 있어요. 광고를 보지 않아도 다른 기능은 그대로 쓸 수 있어요.</p>
+  <p>iPhone 버전은 '추적' 권한을 요청하지 않고, 개인 맞춤이 아닌 광고만 표시하며, 다른 앱이나 웹사이트에 걸쳐 사용자를 추적하지 않아요.</p>
+  <p>광고를 표시할 때 Google은 기기의 광고 ID, 대략적인 위치(IP 주소로 추정), 앱 상호작용 및 진단 데이터를 수집·처리하여 광고 게재와 측정, 사기 방지에 사용할 수 있어요. 유럽 경제 지역, 영국, 스위스에서는 먼저 동의를 요청해요(iPhone 버전은 동의 여부와 관계없이 개인 맞춤이 아닌 광고만 표시해요). iPhone 버전은 광고 식별자(IDFA)를 사용하지 않고 추적 권한도 요청하지 않아요. Android 버전은 휴대폰의 '설정 → Google → 광고'에서 광고 ID를 재설정하거나 삭제할 수 있어요. 자세한 내용은 <a href="https://policies.google.com/technologies/partner-sites">Google이 Google 서비스를 사용하는 사이트 또는 앱의 정보를 사용하는 방법</a>을 참고하세요. 녹음한 울음소리와 분석 결과는 광고주에게 제공되지 않아요.</p>
+
+  <h2>광고 제거(인앱 구매, iPhone 버전만)</h2>
+  <p>iPhone 버전은 '출처' 탭에서 '광고 제거'를 한 번에 구매할 수 있어요(실제 가격은 App Store 표시 기준). 배너가 더 이상 나오지 않고, 수신 연장과 버튼 추가도 광고 없이 바로 돼요. 결제는 App Store가 처리하며 저희는 결제 정보를 받지 않아요. 앱은 광고 표시 여부를 정하기 위해 구매했는지만 스토어에 확인해요. 휴대폰을 바꾸거나 앱을 다시 설치한 뒤에는 '구매 복원'을 누르세요.</p>
+
+  <h2>아동 개인정보</h2>
+  <p>이 앱은 아동을 위해 설계되지 않았으며, 아동의 개인정보를 의도적으로 수집하지 않아요.</p>
+
+  <h2>문의</h2>
+  <p>이 방침에 관한 질문은 이메일로 보내 주세요: <a href="mailto:toget300@gmail.com">toget300@gmail.com</a></p>
+</main>
+<script>
+(function () {
+  var L = ['zh-Hant', 'en', 'zh-Hans', 'ja', 'ko'], T = {"zh-Hant": "隱私權政策｜貓咪對講機", "en": "Privacy Policy | Cat Walkie-Talkie", "zh-Hans": "隐私政策｜猫咪对讲机", "ja": "プライバシーポリシー｜ねこ無線機", "ko": "개인정보처리방침 | 고양이 무전기"}, B = {"zh-Hant": "← 支援與常見問題", "en": "← Support & FAQ", "zh-Hans": "← 支持与常见问题", "ja": "← サポートとよくある質問", "ko": "← 지원 및 자주 묻는 질문"};
+  function pick(t) { t = String(t || '').toLowerCase(); if (/^zh[-_](hant|tw|hk|mo)/.test(t)) return 'zh-Hant'; if (/^zh/.test(t)) return 'zh-Hans'; if (/^ja/.test(t)) return 'ja'; if (/^ko/.test(t)) return 'ko'; if (/^en/.test(t)) return 'en'; return null; }
+  var q = /[?&]lang=([\w-]+)/.exec(location.search), pref = q ? q[1] : null;
+  if (!pref) { try { pref = localStorage.getItem('lang'); } catch (e) {} }
+  var lang = L.indexOf(pref) >= 0 ? pref : null;
+  if (!lang) { var ls = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language]; for (var i = 0; i < ls.length && !lang; i++) lang = pick(ls[i]); }
+  lang = lang || 'en';
+  document.documentElement.lang = lang;
+  document.title = T[lang];
+  document.querySelector('.back').textContent = B[lang];
+  document.querySelectorAll('main').forEach(function (m) { m.hidden = m.lang !== lang; });
+  document.querySelectorAll('.langs a').forEach(function (a) { if (a.dataset.l === lang) a.setAttribute('aria-current', 'true'); });
+})();
+</script>
 </body>
 </html>
