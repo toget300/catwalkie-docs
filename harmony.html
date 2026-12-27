@@ -1,0 +1,44 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
+<title>貓咪關係圖｜貓咪對講機</title>
+<style>
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:#141d24;color:#f3ece0;font:16px/1.65 -apple-system,system-ui,"PingFang TC","Noto Sans TC","Segoe UI",sans-serif}
+main{box-sizing:border-box;width:100%;max-width:420px;padding:24px 20px 40px;text-align:center}
+svg{width:190px;height:auto}h1{font-size:24px;line-height:1.35;margin:14px 0 6px;text-wrap:balance}p{margin:0 0 18px}
+a.b,button{box-sizing:border-box;display:block;width:100%;min-height:52px;padding:12px;margin:0 0 10px;border:2px solid #f3ece0;border-radius:14px;background:none;color:#f3ece0;font:inherit;font-weight:700;text-decoration:none;cursor:pointer}
+a.go{background:#d9822b;border-color:#d9822b;color:#1e1303;font-size:18px}small{display:block;opacity:.8;margin-top:14px}[hidden]{display:none!important}:lang(ko) main{word-break:keep-all}
+</style></head><body><main>
+<svg viewBox="0 0 412 214" aria-hidden="true"><path d="M12 118 34 28Q38 12 52 24L136 92ZM400 118 378 28Q374 12 360 24L276 92Z" fill="#4b5f70"/><path d="M40 92 50 46Q52 38 59 44L104 84ZM372 92 362 46Q360 38 353 44L308 84Z" fill="#c79a95"/><path d="M0 214V116Q0 88 28 80 206 50 384 80 412 88 412 116V214Z" fill="#4b5f70"/><g fill="#b9cdae" stroke="#1e2830" stroke-width="5"><ellipse cx="124" cy="142" rx="38" ry="25"/><ellipse cx="288" cy="142" rx="38" ry="25"/></g><g fill="#1a2a1f"><ellipse cx="124" cy="142" rx="6" ry="21"/><ellipse cx="288" cy="142" rx="6" ry="21"/></g><path d="M196 158Q206 154 216 158L206 170Z" fill="#c79a95"/></svg>
+<h1 id="h"></h1><p id="p"></p>
+<a class="b go" id="open"></a>
+<a class="b" id="ios" href="https://apps.apple.com/app/id6830203684"></a>
+<a class="b" id="play" href="https://play.google.com/store/apps/details?id=tw.catwalkie.app"></a>
+<button type="button" id="copy"></button>
+<small id="s"></small>
+</main><script>
+/* 關係圖的內容在網址 # 後面，瀏覽器不會送到伺服器；這一頁也不讀取內容，只把它交給 App */
+(function () {
+  var D = {
+    'zh-Hant': ['朋友分享了貓咪關係圖給你', '用「貓咪對講機」打開，看看哪兩隻合得來、哪兩隻要留意。', '在貓咪對講機打開', '還沒安裝：App Store', '還沒安裝：Google Play', '複製連結', '已複製', '需要 1.3.0 以上的版本。裝好後回來再點一次「打開」；沒有反應的話，複製連結，貼到 App 的「關係圖」頁。內容只在這條連結裡，這個網頁不會儲存。', '這條連結不完整', '請朋友從貓咪對講機再分享一次。', '貓咪關係圖｜貓咪對講機'],
+    en: ['A friend shared a cat relationship map with you', 'Open it in Cat Walkie-Talkie to see which cats get along and which need watching.', 'Open in Cat Walkie-Talkie', 'Get it on the App Store', 'Get it on Google Play', 'Copy link', 'Copied', 'Requires version 1.3.0 or later. After installing, come back and tap Open again. If nothing happens, copy the link and paste it on the Harmony tab in the app. The content is only in this link; this page does not save it.', 'This link is incomplete', 'Ask your friend to share it again from Cat Walkie-Talkie.', 'Cat Harmony | Cat Walkie-Talkie'],
+    'zh-Hans': ['朋友分享了猫咪关系图给你', '用「猫咪对讲机」打开，看看哪两只合得来、哪两只要留意。', '在猫咪对讲机打开', '还没安装：App Store', '还没安装：Google Play', '复制链接', '已复制', '需要 1.3.0 以上的版本。装好后回来再点一次「打开」；没有反应的话，复制链接，粘贴到 App 的「关系图」页。内容只在这条链接里，这个网页不会保存。', '这条链接不完整', '请朋友从猫咪对讲机再分享一次。', '猫咪关系图｜猫咪对讲机'],
+    ja: ['友だちから猫の関係図が届きました', '「ねこ無線機」で開くと、仲のいい猫と、気をつけたい猫がわかります。', 'ねこ無線機で開く', 'App Store で入手', 'Google Play で入手', 'リンクをコピー', 'コピーしました', 'バージョン 1.3.0 以上が必要です。インストール後、このページに戻ってもう一度「開く」をタップしてください。反応がない場合は、リンクをコピーしてアプリの「関係図」タブに貼り付けてください。内容はこのリンクの中だけにあり、このページには保存されません。', 'リンクが不完全です', 'ねこ無線機からもう一度共有してもらってください。', '猫の関係図｜ねこ無線機'],
+    ko: ['친구가 고양이 관계도를 보냈어요', '‘고양이 무전기’로 열면 어떤 고양이가 잘 지내고 누구를 살펴봐야 하는지 볼 수 있어요.', '고양이 무전기에서 열기', 'App Store에서 받기', 'Google Play에서 받기', '링크 복사', '복사했어요', '1.3.0 이상 버전이 필요해요. 설치한 뒤 돌아와 ‘열기’를 다시 누르세요. 반응이 없으면 링크를 복사해 앱의 ‘관계도’ 탭에 붙여 넣으세요. 내용은 이 링크 안에만 있고 이 페이지에는 저장되지 않아요.', '링크가 완전하지 않아요', '친구에게 고양이 무전기에서 다시 공유해 달라고 하세요.', '고양이 관계도 | 고양이 무전기']
+  };
+  function pick(t) { t = String(t || '').toLowerCase(); return /^zh[-_](hant|tw|hk|mo)/.test(t) ? 'zh-Hant' : /^zh/.test(t) ? 'zh-Hans' : /^ja/.test(t) ? 'ja' : /^ko/.test(t) ? 'ko' : /^en/.test(t) ? 'en' : null; }
+  var n = navigator.languages || [navigator.language], l = null, i;
+  for (i = 0; !l && i < n.length; i++) l = pick(n[i]);
+  l = l || 'en'; var t = D[l], $ = function (x) { return document.getElementById(x); };
+  document.documentElement.lang = l; document.title = t[10];
+  var m = /^#(H1[\w-]{20,20000})$/.exec(location.hash), ua = navigator.userAgent, android = /Android/i.test(ua), ios = /iPhone|iPad|iPod/i.test(ua);
+  $('h').textContent = m ? t[0] : t[8]; $('p').textContent = m ? t[1] : t[9];
+  $('open').textContent = t[2]; $('ios').textContent = t[3]; $('play').textContent = t[4]; $('copy').textContent = t[5]; $('s').textContent = t[7];
+  if (m) $('open').href = 'catwalkie://h/' + m[1]; else $('open').hidden = $('copy').hidden = $('s').hidden = true;
+  $('ios').hidden = android; $('play').hidden = ios;
+  $('copy').onclick = function () {
+    function ok() { $('copy').textContent = t[6]; }
+    function old() { var a = document.createElement('textarea'); a.value = location.href; document.body.appendChild(a); a.select(); try { if (document.execCommand('copy')) ok(); } catch (e) {} a.remove(); }
+    if (navigator.clipboard) navigator.clipboard.writeText(location.href).then(ok, old); else old();
+  };
+  window.addEventListener('hashchange', function () { location.reload(); });
+})();
+</script></body></html>
